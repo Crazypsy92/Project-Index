@@ -47,14 +47,13 @@ Private projects, confidential work, and internal project details should be trac
 | --- | --- | --- | --- |
 | Research Data Analysis Tool | Not registered | Data processing, statistical analysis, visualization, and export | Not registered on GitHub |
 | Personal Study System | Not registered | Question bank management, practice sessions, error tracking, and learning statistics | Not registered on GitHub |
-| Unified Content Notes | [unified-content-notes](https://github.com/Crazypsy92/unified-content-notes) | A structure-aware Markdown skill for summarizing, explaining, and formatting videos, articles, films, novels, documentaries, stories, and other source material | Registered |
+| AI Skill Hub | [skill-hub](https://github.com/Crazypsy92/skill-hub) | Central hub for personal AI Skills; one branch per skill (unified-content-notes, article-refinement, engineering-worklog, daily-review, academic-research-suite). Replaces the former unified-content-notes and engineering-worklog-skill repositories. | Registered |
 
 ### 2.5 Project Management and Documentation
 
 | Project | Repository | Description | Status |
 | --- | --- | --- | --- |
 | Personal Record Templates | [personal-project-record-templates](https://github.com/Crazypsy92/personal-project-record-templates) | Four lightweight Obsidian Markdown templates: daily logs, weekly reports, calendar-style monthly reviews, and a consolidated single-file R&D project record | Registered |
-| Engineering Worklog & Daily Review Skills | [engineering-worklog-skill](https://github.com/Crazypsy92/engineering-worklog-skill) | Two AI skills: quantitative engineering work reporting, plus daily work, study, personal-life and problem-solving reviews | Registered |
 | Personal R&D Project Index | [Project-Index](https://github.com/Crazypsy92/Project-Index) | Central navigation and status index for personal projects | Current repository |
 
 ## 3. Project Status Definitions
@@ -115,8 +114,7 @@ Only the relevant section of this document needs to be updated when a project's 
 
 - [x] Register the two remaining project repositories in this index.
 - [x] Mark the STM32 LL Delay project as paused.
-- [x] Register Unified Content Notes.
-- [x] Register Engineering Worklog Skill.
+- [x] Register AI Skill Hub (consolidated all AI skills; former unified-content-notes and engineering-worklog-skill repositories retired).
 - [x] Register the STM32F103 SPI bus, I2C bus, and RTOS repositories.
 - [ ] Register other projects if and when GitHub repositories are created.
 - [ ] Review repository links and project statuses periodically.
