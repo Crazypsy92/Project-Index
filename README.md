@@ -16,11 +16,16 @@ Private projects, confidential work, and internal project details should be trac
 
 ## 2. Current Project Directory
 
+_Last reviewed on 2026-12-18 against all public repositories currently published under GitHub user Crazypsy92._
+
 ### 2.1 Robotics and Simulation
 
 | Project | Repository | Description | Status |
 | --- | --- | --- | --- |
 | Real Robot Control and Grasping | Not registered | Real robot motion control, grasping workflows, and safety verification | Not registered on GitHub |
+| ROS 2 Host Station | [ros2-host-station](https://github.com/Crazypsy92/ros2-host-station) | ROS 2 Jazzy host supervisory controller with MuJoCo and STM32/ESP32 bridges; virtual loopback and MuJoCo tests, plus a Windows-WSL2 TCP bridge benchmark | In Progress |
+| VLA Validation Records | [vla-validation-records](https://github.com/Crazypsy92/vla-validation-records) | Archive of X-VLA and SmolVLA inference, action physical-semantics audits, and LIBERO/MuJoCo simulation acceptance records; Tasks 010–022-A archived; simulation-only validation, no real robot deployment | Maintenance |
+| VLM Workflow Planner | [vl-workflow-planner](https://github.com/Crazypsy92/vl-workflow-planner) | Windows desktop VLM + RAG planner: visual screening, scene-isolated rule retrieval, schema-validated WorkflowPlan JSON, annotated 2D output, and offline RealSense D435i capture | In Progress (initial open-source release) |
 
 ### 2.2 Computer Vision and Perception
 
@@ -39,6 +44,12 @@ Private projects, confidential work, and internal project details should be trac
 | STM32F103 AT24xx I2C Bus | [stm32f103-at24xx-i2c-bus](https://github.com/Crazypsy92/stm32f103-at24xx-i2c-bus) | Bare-metal AT24Cxx I2C EEPROM driver sharing one I2C bus with an SSD1306 OLED on STM32F103C8T6; five-layer architecture (bus arbitration, software/hardware backends, port layer, protocol layer) with ACK-polling write cycles, page-split writes, async transfer interface, and key-driven demo | Under Verification |
 | InsightRTOS on STM32F103ZE | [InsightRTOS-STM32F103ZE-ST7789](https://github.com/Crazypsy92/InsightRTOS-STM32F103ZE-ST7789) | Early-alpha integration of a self-developed Cortex-M3 RTOS (v0.7.5 kernel snapshot) on STM32F103ZET6: MCU-agnostic SPI bus with DMA, ST7789 240×240 display driver, 4-page LCD demo, and a dual-task RTOS smoke image built via CMake presets | In Progress (v0.1.0-alpha; known SPI/DMA timeout budget issue being fixed) |
 | STM32F103 W25QXX LittleFS | [stm32f103-w25qxx-littlefs](https://github.com/Crazypsy92/stm32f103-w25qxx-littlefs) | Bare-metal LittleFS on STM32F103C8T6 + W25Qxx SPI2 NOR Flash with static buffers (`LFS_NO_MALLOC`), SSD1306 OLED (`free_menu` multi-level UI), and TIM3 4x quadrature EC11 encoder | Completed |
+| STM32F103 CANLab | [STM32-CANLab](https://github.com/Crazypsy92/STM32-CANLab) | Bare-metal STM32F103C8T6 CAN bus lab with register-level bxCAN, interrupt/queue-driven TX/RX, CRC-8 heartbeat frames, 32-byte CAN-TP, three-bank filters, high-load stress, bitrate-mismatch recovery, and IWDG recovery; v1.0 baseline sealed with dual-board hardware evidence | Completed |
+| STM32F103 ModbusLab | [STM32-ModbusLab](https://github.com/Crazypsy92/STM32-ModbusLab) | Modbus RTU/RS485 slave and master lab on STM32F103C8T6 using a MCU-independent C protocol core; four-slave scheduler, FC08 diagnostics, byte-order handling, safe parameter changes, IWDG recovery, and host plus dual-board RS485 verification; V1.0 sealed | Completed |
+| STM32F407 SdCard | [STM32F407-SdCard](https://github.com/Crazypsy92/STM32F407-SdCard) | STM32F407ZGT6 SD/FatFs example with compile-time SDIO 4-bit + DMA2 or soft-SPI backend, ST7789 display, KEY1 navigation, 64 KB read/write benchmark, and archived acceptance evidence; V1.0 sealed | Completed |
+| STM32 OLED + EC11 Declarative Menu | [stm32-oled-ec11-menu](https://github.com/Crazypsy92/stm32-oled-ec11-menu) | Lightweight declarative multi-display menu framework (`free_menu` + `menu_hal`, four portable files) with SSD1306 differential refresh, TIM3 hardware EC11 decoder, MultiButton support, and a register-level dual-node bxCAN test application | Maintenance |
+| BLDC ControlLab | [BLDC-ControlLab](https://github.com/Crazypsy92/BLDC-ControlLab) | STM32F407 BLDC motor control lab intended for PWM modulation, FOC, encoder feedback, and closed-loop motion control; the repository currently contains only the initial display/flash BSP migration, with no README or BLDC/FOC code yet | In Progress (repository seeding only) |
+| VirtualEmbeddedLab | [VirtualEmbeddedLab](https://github.com/Crazypsy92/VirtualEmbeddedLab) | Software-only embedded lab on QEMU, Zephyr native_sim, and Renode: Host C11/FatFs, Cortex-M3 FreeRTOS, CAN, Modbus RTU/TCP, I2C, micro-ROS, fault injection, and scripted acceptance gates; some stages remain blocked and real hardware is untested | In Progress |
 | Embedded Black Box Recorder | Not registered | Fault logging, data storage, recovery, and reliability testing | Not registered on GitHub |
 
 ### 2.4 Personal Development Tools
@@ -48,6 +59,7 @@ Private projects, confidential work, and internal project details should be trac
 | Research Data Analysis Tool | Not registered | Data processing, statistical analysis, visualization, and export | Not registered on GitHub |
 | Personal Study System | Not registered | Question bank management, practice sessions, error tracking, and learning statistics | Not registered on GitHub |
 | AI Skill Hub | [skill-hub](https://github.com/Crazypsy92/skill-hub) | Central hub for personal AI Skills; one branch per skill (unified-content-notes, article-refinement, engineering-worklog, daily-review, academic-research-suite). Replaces the former unified-content-notes and engineering-worklog-skill repositories. | Registered |
+| Social2MD | [social2md](https://github.com/Crazypsy92/social2md) | Unified social-content archiving pipeline across videos and documents with shared task state, ASR/OCR, Markdown export, quality checks, resume support, and disk protection; Douyin is integrated, the Bilibili adapter awaits real end-to-end acceptance, and Xiaohongshu is not yet integrated | In Progress |
 
 ### 2.5 Project Management and Documentation
 
@@ -55,6 +67,7 @@ Private projects, confidential work, and internal project details should be trac
 | --- | --- | --- | --- |
 | Personal Record Templates | [personal-project-record-templates](https://github.com/Crazypsy92/personal-project-record-templates) | Four lightweight Obsidian Markdown templates: daily logs, weekly reports, calendar-style monthly reviews, and a consolidated single-file R&D project record | Registered |
 | Personal R&D Project Index | [Project-Index](https://github.com/Crazypsy92/Project-Index) | Central navigation and status index for personal projects | Current repository |
+| Book Archive | [book-relay](https://github.com/Crazypsy92/book-relay) | Long-term book reading and close-reading archive: Mao Selected Works (157 pieces), Lu Xun, classical works, and Yu Hua reading projects, plus a separate game-lore section; GitHub serves as the archival copy | In Progress |
 
 ## 3. Project Status Definitions
 
@@ -116,6 +129,7 @@ Only the relevant section of this document needs to be updated when a project's 
 - [x] Mark the STM32 LL Delay project as paused.
 - [x] Register AI Skill Hub (consolidated all AI skills; former unified-content-notes and engineering-worklog-skill repositories retired).
 - [x] Register the STM32F103 SPI bus, I2C bus, and RTOS repositories.
+- [x] Register the remaining public repositories (STM32-CANLab, STM32-ModbusLab, STM32F407-SdCard, stm32-oled-ec11-menu, BLDC-ControlLab, VirtualEmbeddedLab, ros2-host-station, vla-validation-records, vl-workflow-planner, social2md, book-relay).
 - [ ] Register other projects if and when GitHub repositories are created.
 - [ ] Review repository links and project statuses periodically.
 
