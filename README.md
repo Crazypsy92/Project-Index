@@ -16,7 +16,7 @@ Private projects, confidential work, and internal project details should be trac
 
 ## 2. Current Project Directory
 
-_Last reviewed on 2026-12-18 against all public repositories currently published under GitHub user Crazypsy92._
+_Last reviewed on 2026-12-26 against all public repositories currently published under GitHub user Crazypsy92._
 
 ### 2.1 Robotics and Simulation
 
@@ -46,6 +46,8 @@ _Last reviewed on 2026-12-18 against all public repositories currently published
 | STM32F103 W25QXX LittleFS | [stm32f103-w25qxx-littlefs](https://github.com/Crazypsy92/stm32f103-w25qxx-littlefs) | Bare-metal LittleFS on STM32F103C8T6 + W25Qxx SPI2 NOR Flash with static buffers (`LFS_NO_MALLOC`), SSD1306 OLED (`free_menu` multi-level UI), and TIM3 4x quadrature EC11 encoder | Completed |
 | STM32F103 CANLab | [STM32-CANLab](https://github.com/Crazypsy92/STM32-CANLab) | Bare-metal STM32F103C8T6 CAN bus lab with register-level bxCAN, interrupt/queue-driven TX/RX, CRC-8 heartbeat frames, 32-byte CAN-TP, three-bank filters, high-load stress, bitrate-mismatch recovery, and IWDG recovery; v1.0 baseline sealed with dual-board hardware evidence | Completed |
 | STM32F103 ModbusLab | [STM32-ModbusLab](https://github.com/Crazypsy92/STM32-ModbusLab) | Modbus RTU/RS485 slave and master lab on STM32F103C8T6 using a MCU-independent C protocol core; four-slave scheduler, FC08 diagnostics, byte-order handling, safe parameter changes, IWDG recovery, and host plus dual-board RS485 verification; V1.0 sealed | Completed |
+| STM32F103 USART Multi-Strategy RX Lab | [STM32-USARTLab](https://github.com/Crazypsy92/STM32-USARTLab) | Bare-metal LL/CMake USART1 lab on STM32F103C8T6: four runtime-switchable RX strategies (Ring / PingPong / SimDouble / RxneIdle), lock-free SPSC ring buffer, interrupt-driven TX, SSD1306 OLED + EC11 monitor, VOFA+ FireWater telemetry, serial command parser, and R0–R7.1 board-level evidence; v1.0 sealed | Completed (physical EC11/OLED manual check pending) |
+| STM32F103 ADC1 Multi-Strategy Lab | [STM32-ADCLab](https://github.com/Crazypsy92/STM32-ADCLab) | Converted from STM32-USARTLab to ADC1 eight-strategy acquisition on STM32F103C8T6 (PA0/PA1, 12 MHz ADC clock): Poll / Int / Ring / Double / Single / Inj / Dual / Tim over a shared strategy pool, with OLED + EC11 monitor, VOFA+ FireWater and serial command console; eight-strategy board-level validation recorded, external reference-voltage calibration not performed | Under Verification (board-level passed; calibration pending) |
 | STM32F407 SdCard | [STM32F407-SdCard](https://github.com/Crazypsy92/STM32F407-SdCard) | STM32F407ZGT6 SD/FatFs example with compile-time SDIO 4-bit + DMA2 or soft-SPI backend, ST7789 display, KEY1 navigation, 64 KB read/write benchmark, and archived acceptance evidence; V1.0 sealed | Completed |
 | STM32 OLED + EC11 Declarative Menu | [stm32-oled-ec11-menu](https://github.com/Crazypsy92/stm32-oled-ec11-menu) | Lightweight declarative multi-display menu framework (`free_menu` + `menu_hal`, four portable files) with SSD1306 differential refresh, TIM3 hardware EC11 decoder, MultiButton support, and a register-level dual-node bxCAN test application | Maintenance |
 | BLDC ControlLab | [BLDC-ControlLab](https://github.com/Crazypsy92/BLDC-ControlLab) | STM32F407 BLDC motor control lab intended for PWM modulation, FOC, encoder feedback, and closed-loop motion control; the repository currently contains only the initial display/flash BSP migration, with no README or BLDC/FOC code yet | In Progress (repository seeding only) |
@@ -130,6 +132,7 @@ Only the relevant section of this document needs to be updated when a project's 
 - [x] Register AI Skill Hub (consolidated all AI skills; former unified-content-notes and engineering-worklog-skill repositories retired).
 - [x] Register the STM32F103 SPI bus, I2C bus, and RTOS repositories.
 - [x] Register the remaining public repositories (STM32-CANLab, STM32-ModbusLab, STM32F407-SdCard, stm32-oled-ec11-menu, BLDC-ControlLab, VirtualEmbeddedLab, ros2-host-station, vla-validation-records, vl-workflow-planner, social2md, book-relay).
+- [x] Register the newly published STM32-USARTLab and STM32-ADCLab repositories.
 - [ ] Register other projects if and when GitHub repositories are created.
 - [ ] Review repository links and project statuses periodically.
 
