@@ -27,14 +27,7 @@ _Last reviewed on 2026-12-30 against all public repositories currently published
 | VLA Validation Records | [vla-validation-records](https://github.com/Crazypsy92/vla-validation-records) | Archive of X-VLA and SmolVLA inference, action physical-semantics audits, and LIBERO/MuJoCo simulation acceptance records; Tasks 010–022-A archived; simulation-only validation, no real robot deployment | Maintenance |
 | VLM Workflow Planner | [vl-workflow-planner](https://github.com/Crazypsy92/vl-workflow-planner) | Windows desktop VLM + RAG planner: visual screening, scene-isolated rule retrieval, schema-validated WorkflowPlan JSON, annotated 2D output, and offline RealSense D435i capture | In Progress (initial open-source release) |
 
-### 2.2 Computer Vision and Perception
-
-| Project | Repository | Description | Status |
-| --- | --- | --- | --- |
-| RGB-D Vision Module | Not registered | RGB-D acquisition, depth processing, segmentation, and geometric computation | Not registered on GitHub |
-| Shelf Product Localization | Not registered | Product detection, instance segmentation, OCR, and 3D localization | Not registered on GitHub |
-
-### 2.3 Embedded Systems
+### 2.2 Embedded Systems
 
 | Project | Repository | Description | Status |
 | --- | --- | --- | --- |
@@ -54,19 +47,17 @@ _Last reviewed on 2026-12-30 against all public repositories currently published
 | STM32F407 SdCard | [STM32F407-SdCard](https://github.com/Crazypsy92/STM32F407-SdCard) | STM32F407ZGT6 SD/FatFs example with compile-time SDIO 4-bit + DMA2 or soft-SPI backend, ST7789 display, KEY1 navigation, 64 KB read/write benchmark, and archived acceptance evidence; V1.0 sealed | Completed |
 | STM32 OLED + EC11 Declarative Menu | [stm32-oled-ec11-menu](https://github.com/Crazypsy92/stm32-oled-ec11-menu) | Lightweight declarative multi-display menu framework (`free_menu` + `menu_hal`, four portable files) with SSD1306 differential refresh, TIM3 hardware EC11 decoder, MultiButton support, and a register-level dual-node bxCAN test application | Maintenance |
 | BLDC ControlLab | [BLDC-ControlLab](https://github.com/Crazypsy92/BLDC-ControlLab) | STM32F407 BLDC motor control lab intended for PWM modulation, FOC, encoder feedback, and closed-loop motion control; the repository currently contains only the initial display/flash BSP migration, with no README or BLDC/FOC code yet | In Progress (repository seeding only) |
-| VirtualEmbeddedLab | [VirtualEmbeddedLab](https://github.com/Crazypsy92/VirtualEmbeddedLab) | Software-only embedded lab on QEMU, Zephyr native_sim, and Renode: Host C11/FatFs, Cortex-M3 FreeRTOS, CAN, Modbus RTU/TCP, I2C, micro-ROS, fault injection, and scripted acceptance gates; some stages remain blocked and real hardware is untested | In Progress |
-| Embedded Black Box Recorder | Not registered | Fault logging, data storage, recovery, and reliability testing | Not registered on GitHub |
+| VirtualEmbeddedLab | [VirtualEmbeddedLab](https://github.com/Crazypsy92/VirtualEmbeddedLab) | Software-only embedded lab on QEMU, Zephyr native_sim, and Renode: Host C11/FatFs, Cortex-M3 FreeRTOS, CAN, Modbus RTU/TCP, I2C, micro-ROS, fault injection, and scripted acceptance gates; also houses the in-progress embedded fault black-box recorder (Cortex-M3/FreeRTOS exception-context capture, reset persistence, and PC symbolization; QEMU-verified, hardware untested); some stages remain blocked | In Progress |
 
-### 2.4 Personal Development Tools
+### 2.3 Personal Development Tools
 
 | Project | Repository | Description | Status |
 | --- | --- | --- | --- |
 | Research Data Analysis Tool | Not registered | Data processing, statistical analysis, visualization, and export | Not registered on GitHub |
-| Personal Study System | Not registered | Question bank management, practice sessions, error tracking, and learning statistics | Not registered on GitHub |
 | AI Skill Hub | [skill-hub](https://github.com/Crazypsy92/skill-hub) | Central hub for personal AI Skills; one branch per skill (unified-content-notes, article-refinement, engineering-worklog, daily-review, academic-research-suite). Replaces the former unified-content-notes and engineering-worklog-skill repositories. | Registered |
 | Social2MD | [social2md](https://github.com/Crazypsy92/social2md) | Unified social-content archiving pipeline across videos and documents with shared task state, ASR/OCR, Markdown export, quality checks, resume support, and disk protection; Douyin is integrated, the Bilibili adapter awaits real end-to-end acceptance, and Xiaohongshu is not yet integrated | In Progress |
 
-### 2.5 Project Management and Documentation
+### 2.4 Project Management and Documentation
 
 | Project | Repository | Description | Status |
 | --- | --- | --- | --- |
@@ -137,6 +128,7 @@ Only the relevant section of this document needs to be updated when a project's 
 - [x] Register the remaining public repositories (STM32-CANLab, STM32-ModbusLab, STM32F407-SdCard, stm32-oled-ec11-menu, BLDC-ControlLab, VirtualEmbeddedLab, ros2-host-station, vla-validation-records, vl-workflow-planner, social2md, book-relay).
 - [x] Register the newly published STM32-USARTLab and STM32-ADCLab repositories.
 - [x] Register the newly published STM32-FlashLab, STM32-EC11Lab, and Adc_Dma_Double_Cache_Rtos repositories.
+- [x] Fold the Embedded Black Box Recorder scope into VirtualEmbeddedLab; remove the unstarted Personal Study System entry and retire the Computer Vision and Perception section.
 - [ ] Register other projects if and when GitHub repositories are created.
 - [ ] Review repository links and project statuses periodically.
 
