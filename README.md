@@ -16,7 +16,7 @@ Private projects, confidential work, and internal project details should be trac
 
 ## 2. Current Project Directory
 
-_Last reviewed on 2026-12-26 against all public repositories currently published under GitHub user Crazypsy92._
+_Last reviewed on 2026-12-30 against all public repositories currently published under GitHub user Crazypsy92._
 
 ### 2.1 Robotics and Simulation
 
@@ -48,6 +48,9 @@ _Last reviewed on 2026-12-26 against all public repositories currently published
 | STM32F103 ModbusLab | [STM32-ModbusLab](https://github.com/Crazypsy92/STM32-ModbusLab) | Modbus RTU/RS485 slave and master lab on STM32F103C8T6 using a MCU-independent C protocol core; four-slave scheduler, FC08 diagnostics, byte-order handling, safe parameter changes, IWDG recovery, and host plus dual-board RS485 verification; V1.0 sealed | Completed |
 | STM32F103 USART Multi-Strategy RX Lab | [STM32-USARTLab](https://github.com/Crazypsy92/STM32-USARTLab) | Bare-metal LL/CMake USART1 lab on STM32F103C8T6: four runtime-switchable RX strategies (Ring / PingPong / SimDouble / RxneIdle), lock-free SPSC ring buffer, interrupt-driven TX, SSD1306 OLED + EC11 monitor, VOFA+ FireWater telemetry, serial command parser, and R0–R7.1 board-level evidence; v1.0 sealed | Completed (physical EC11/OLED manual check pending) |
 | STM32F103 ADC1 Multi-Strategy Lab | [STM32-ADCLab](https://github.com/Crazypsy92/STM32-ADCLab) | Converted from STM32-USARTLab to ADC1 eight-strategy acquisition on STM32F103C8T6 (PA0/PA1, 12 MHz ADC clock): Poll / Int / Ring / Double / Single / Inj / Dual / Tim over a shared strategy pool, with OLED + EC11 monitor, VOFA+ FireWater and serial command console; eight-strategy board-level validation recorded, external reference-voltage calibration not performed | Under Verification (board-level passed; calibration pending) |
+| STM32F103 ADC DMA Double-Buffer RTOS | [Adc_Dma_Double_Cache_Rtos](https://github.com/Crazypsy92/Adc_Dma_Double_Cache_Rtos) | STM32F103C8T6 ADC1 + DMA1 circular A/B double-buffer (64 samples per channel per half, HT/TC interrupts) with FreeRTOS ADC/UI tasks, EC11 + SSD1306 OLED monitor/waveform/control menus, VOFA+ FireWater telemetry, and a layered CMake build; board test recorded matched A/B block and HT/TC interrupt counters, zero DMA errors, decoded OLED buffers, and USART1 output (SWD-injected input; physical EC11/OLED check pending) | Under Verification (board-level passed; physical EC11/OLED check pending) |
+| STM32F103 EC11 Multi-Mode Encoder Lab | [STM32-EC11Lab](https://github.com/Crazypsy92/STM32-EC11Lab) | STM32F103C8T6 bare-metal LL/CMake EC11 lab with four hot-switchable counting strategies (EXTI A-fall with non-blocking debounce, EXTI AB 4× quadrature, TIM3 hardware encoder, TIM2 1 ms polling), SSD1306 OLED diagnostics, KEY/EC11 reset, and CMake presets | In Progress (implementation present; no board-level verification recorded) |
+| STM32F103 Internal Flash Lab | [STM32-FlashLab](https://github.com/Crazypsy92/STM32-FlashLab) | STM32F103C8T6 internal Flash (FPEC) LL/CMake lab: unlock/lock, page erase, half-word/word and full-page programming with readback, address guards, and a linker-reserved 1 KiB test page; six-step power-on self-test PASS on board with serial/SWD evidence, SSD1306 OLED step pages, and EC11/KEY re-run navigation (physical EC11/button check and long-term retention tests pending) | Under Verification (board self-test passed; EC11/button manual check and long-term retention pending) |
 | STM32F407 SdCard | [STM32F407-SdCard](https://github.com/Crazypsy92/STM32F407-SdCard) | STM32F407ZGT6 SD/FatFs example with compile-time SDIO 4-bit + DMA2 or soft-SPI backend, ST7789 display, KEY1 navigation, 64 KB read/write benchmark, and archived acceptance evidence; V1.0 sealed | Completed |
 | STM32 OLED + EC11 Declarative Menu | [stm32-oled-ec11-menu](https://github.com/Crazypsy92/stm32-oled-ec11-menu) | Lightweight declarative multi-display menu framework (`free_menu` + `menu_hal`, four portable files) with SSD1306 differential refresh, TIM3 hardware EC11 decoder, MultiButton support, and a register-level dual-node bxCAN test application | Maintenance |
 | BLDC ControlLab | [BLDC-ControlLab](https://github.com/Crazypsy92/BLDC-ControlLab) | STM32F407 BLDC motor control lab intended for PWM modulation, FOC, encoder feedback, and closed-loop motion control; the repository currently contains only the initial display/flash BSP migration, with no README or BLDC/FOC code yet | In Progress (repository seeding only) |
@@ -133,6 +136,7 @@ Only the relevant section of this document needs to be updated when a project's 
 - [x] Register the STM32F103 SPI bus, I2C bus, and RTOS repositories.
 - [x] Register the remaining public repositories (STM32-CANLab, STM32-ModbusLab, STM32F407-SdCard, stm32-oled-ec11-menu, BLDC-ControlLab, VirtualEmbeddedLab, ros2-host-station, vla-validation-records, vl-workflow-planner, social2md, book-relay).
 - [x] Register the newly published STM32-USARTLab and STM32-ADCLab repositories.
+- [x] Register the newly published STM32-FlashLab, STM32-EC11Lab, and Adc_Dma_Double_Cache_Rtos repositories.
 - [ ] Register other projects if and when GitHub repositories are created.
 - [ ] Review repository links and project statuses periodically.
 
